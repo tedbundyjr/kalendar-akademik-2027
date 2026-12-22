@@ -26,7 +26,7 @@ Choose the file for your school's kumpulan. Each file is self-contained: term br
 
 </details>
 
-Interactive preview: open [`docs/preview.html`](docs/preview.html) in a browser — toggle Kumpulan A / B and hover or tap any coloured day to see its events.
+Interactive preview: [tedbundyjr.github.io/kalendar-akademik-2027](https://tedbundyjr.github.io/kalendar-akademik-2027/preview.html) — toggle Kumpulan A / B and hover or tap any coloured day to see its events. The standalone page is [`docs/preview.html`](docs/preview.html).
 
 ## What's inside
 
@@ -118,6 +118,7 @@ All dates are all-day events; no alarms or reminders are attached.
 │   ├── SOURCE.md                 # provenance and extraction decisions
 │   ├── IMPORT.md                 # macOS Calendar / Google Calendar import guide
 │   ├── preview.html              # interactive year preview (standalone)
+│   ├── index.html                # GitHub Pages redirect to preview.html
 │   ├── preview-kumpulan-a.png    # README preview image — Kumpulan A
 │   ├── preview-kumpulan-b.png    # README preview image — Kumpulan B
 │   ├── RELEASE_PLAN.md           # v0.9 release checklist and commands
