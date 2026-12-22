@@ -1,0 +1,6 @@
+* text=auto eol=lf
+
+# Keep the distributable calendar files byte-exact (CRLF per RFC 5545).
+*.ics -text linguist-language=iCalendar
+
+*.pdf binary

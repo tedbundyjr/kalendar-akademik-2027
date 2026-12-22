@@ -1,0 +1,785 @@
+{
+  "year": 2027,
+  "source": "KALENDAR AKADEMIK 2027 - CIKGU SHARE.pdf (Surat Siaran KPM Bil. 1 Tahun 2026; SPANM Bil. 5 Tahun 2026)",
+  "groups": {
+    "A": {
+      "name": "Kumpulan A",
+      "states": [
+        "Kedah",
+        "Kelantan",
+        "Terengganu"
+      ],
+      "calendar": "Kalendar-Akademik-2027-Kumpulan-A.ics",
+      "label": "Kumpulan A (Kedah / Kelantan / Terengganu)"
+    },
+    "B": {
+      "name": "Kumpulan B",
+      "states": [
+        "Johor",
+        "Melaka",
+        "Negeri Sembilan",
+        "Pahang",
+        "Perak",
+        "Perlis",
+        "Pulau Pinang",
+        "Sabah",
+        "Sarawak",
+        "Selangor",
+        "W.P. Kuala Lumpur",
+        "W.P. Labuan",
+        "W.P. Putrajaya"
+      ],
+      "calendar": "Kalendar-Akademik-2027-Kumpulan-B.ics",
+      "label": "Kumpulan B (negeri-negeri lain)"
+    }
+  },
+  "events": [
+    {
+      "id": "sesi-bermula-2027",
+      "start": "2027-01-04",
+      "end": "2027-01-04",
+      "scope": "both",
+      "category": "Sesi Persekolahan",
+      "summary": "Sesi Persekolahan 2027 Bermula — Kumpulan {group}",
+      "description": "Mula Persekolahan Sesi Akademik 2027 bagi Kumpulan {group}: 4 Januari 2027 (Isnin)."
+    },
+    {
+      "id": "cuti-penggal-1-a",
+      "start": "2027-03-05",
+      "end": "2027-03-13",
+      "scope": "A",
+      "category": "Cuti Penggal",
+      "summary": "Cuti Penggal 1/2027 — Kumpulan A (9 hari)",
+      "description": "Cuti Penggal 1 Sesi Persekolahan 2027 — Kumpulan A (Kedah, Kelantan, Terengganu): 05–13 Mac 2027 (9 hari)."
+    },
+    {
+      "id": "cuti-penggal-1-b",
+      "start": "2027-03-06",
+      "end": "2027-03-14",
+      "scope": "B",
+      "category": "Cuti Penggal",
+      "summary": "Cuti Penggal 1/2027 — Kumpulan B (9 hari)",
+      "description": "Cuti Penggal 1 Sesi Persekolahan 2027 — Kumpulan B: 06–14 Mac 2027 (9 hari)."
+    },
+    {
+      "id": "cuti-pertengahan-tahun-a",
+      "start": "2027-05-21",
+      "end": "2027-06-05",
+      "scope": "A",
+      "category": "Cuti Penggal",
+      "summary": "Cuti Pertengahan Tahun 2027 — Kumpulan A (16 hari)",
+      "description": "Cuti Pertengahan Tahun Sesi Persekolahan 2027 — Kumpulan A (Kedah, Kelantan, Terengganu): 21 Mei – 05 Jun 2027 (16 hari)."
+    },
+    {
+      "id": "cuti-pertengahan-tahun-b",
+      "start": "2027-05-22",
+      "end": "2027-06-06",
+      "scope": "B",
+      "category": "Cuti Penggal",
+      "summary": "Cuti Pertengahan Tahun 2027 — Kumpulan B (16 hari)",
+      "description": "Cuti Pertengahan Tahun Sesi Persekolahan 2027 — Kumpulan B: 22 Mei – 06 Jun 2027 (16 hari)."
+    },
+    {
+      "id": "cuti-penggal-2-a",
+      "start": "2027-08-27",
+      "end": "2027-09-04",
+      "scope": "A",
+      "category": "Cuti Penggal",
+      "summary": "Cuti Penggal 2/2027 — Kumpulan A (9 hari)",
+      "description": "Cuti Penggal 2 Sesi Persekolahan 2027 — Kumpulan A (Kedah, Kelantan, Terengganu): 27 Ogos – 04 September 2027 (9 hari)."
+    },
+    {
+      "id": "cuti-penggal-2-b",
+      "start": "2027-08-28",
+      "end": "2027-09-05",
+      "scope": "B",
+      "category": "Cuti Penggal",
+      "summary": "Cuti Penggal 2/2027 — Kumpulan B (9 hari)",
+      "description": "Cuti Penggal 2 Sesi Persekolahan 2027 — Kumpulan B: 28 Ogos – 05 September 2027 (9 hari)."
+    },
+    {
+      "id": "cuti-akhir-a",
+      "start": "2027-12-03",
+      "end": "2027-12-31",
+      "scope": "A",
+      "category": "Cuti Penggal",
+      "summary": "Cuti Akhir Persekolahan 2027 — Kumpulan A (29 hari)",
+      "description": "Cuti Akhir Persekolahan 2027 — Kumpulan A (Kedah, Kelantan, Terengganu): 03–31 Disember 2027 (29 hari)."
+    },
+    {
+      "id": "cuti-akhir-b",
+      "start": "2027-12-04",
+      "end": "2027-12-31",
+      "scope": "B",
+      "category": "Cuti Penggal",
+      "summary": "Cuti Akhir Persekolahan 2027 — Kumpulan B (28 hari)",
+      "description": "Cuti Akhir Persekolahan 2027 — Kumpulan B: 04–31 Disember 2027 (28 hari)."
+    },
+    {
+      "id": "cny-tambahan-a-1",
+      "start": "2027-02-09",
+      "end": "2027-02-11",
+      "scope": "A",
+      "category": "Cuti Tambahan KPM",
+      "summary": "Cuti Tambahan KPM (Tahun Baru Cina) — Kumpulan A",
+      "description": "09–11 Februari 2027 (Selasa–Khamis): 3 hari Cuti Tambahan KPM untuk Kumpulan A (Kedah). Kelantan & Terengganu juga mendapat 8 Februari 2027 (4 hari)."
+    },
+    {
+      "id": "cny-tambahan-knt",
+      "start": "2027-02-08",
+      "end": "2027-02-08",
+      "scope": "A",
+      "category": "Cuti Tambahan KPM",
+      "summary": "Cuti Tambahan KPM (Tahun Baru Cina) — Kelantan & Terengganu sahaja",
+      "description": "08.02.2027 (Isnin) — *Kelantan & Terengganu sahaja. 4 hari Cuti Tambahan KPM untuk Kumpulan A (Kelantan & Terengganu): 8–11 Februari 2027."
+    },
+    {
+      "id": "cny-tambahan-b-1",
+      "start": "2027-02-05",
+      "end": "2027-02-05",
+      "scope": "B",
+      "category": "Cuti Tambahan KPM",
+      "summary": "Cuti Tambahan KPM (Tahun Baru Cina) — Kumpulan B",
+      "description": "05.02.2027 (Jumaat). Lima (5) hari Cuti Tambahan KPM untuk Kumpulan B: 5, 9–12 Februari 2027."
+    },
+    {
+      "id": "cny-tambahan-b-2",
+      "start": "2027-02-09",
+      "end": "2027-02-12",
+      "scope": "B",
+      "category": "Cuti Tambahan KPM",
+      "summary": "Cuti Tambahan KPM (Tahun Baru Cina) — Kumpulan B",
+      "description": "09–12 Februari 2027 (Selasa–Jumaat). Lima (5) hari Cuti Tambahan KPM untuk Kumpulan B: 5, 9–12 Februari 2027."
+    },
+    {
+      "id": "raya-tambahan-a",
+      "start": "2027-03-14",
+      "end": "2027-03-14",
+      "scope": "A",
+      "category": "Cuti Tambahan KPM",
+      "summary": "Cuti Tambahan KPM (Hari Raya Aidilfitri) — Kumpulan A",
+      "description": "14.03.2027 (Ahad) — Satu (1) hari Cuti Tambahan KPM untuk Kumpulan A."
+    },
+    {
+      "id": "deepavali-cuti-a",
+      "start": "2027-10-27",
+      "end": "2027-10-27",
+      "scope": "A",
+      "category": "Cuti Perayaan",
+      "summary": "Cuti Perayaan Deepavali — Kumpulan A",
+      "description": "Cuti Perayaan (Deepavali): Kumpulan A 27.10.2027 (Rabu). Satu (1) hari Cuti Tambahan KPM untuk Kumpulan A."
+    },
+    {
+      "id": "deepavali-cuti-b-1",
+      "start": "2027-10-27",
+      "end": "2027-10-27",
+      "scope": "B",
+      "category": "Cuti Perayaan",
+      "summary": "Cuti Perayaan Deepavali — Kumpulan B",
+      "description": "Cuti Perayaan (Deepavali): Kumpulan B 27.10.2027 (Rabu) dan 29.10.2027 (Jumaat) — semua negeri Kumpulan B kecuali Negeri Sarawak. Dua (2) hari Cuti Peruntukan KPM untuk Kumpulan B."
+    },
+    {
+      "id": "deepavali-cuti-b-2",
+      "start": "2027-10-29",
+      "end": "2027-10-29",
+      "scope": "B",
+      "category": "Cuti Perayaan",
+      "summary": "Cuti Perayaan Deepavali — Kumpulan B",
+      "description": "Cuti Perayaan (Deepavali): Kumpulan B 27.10.2027 (Rabu) dan 29.10.2027 (Jumaat) — semua negeri Kumpulan B kecuali Negeri Sarawak. Dua (2) hari Cuti Peruntukan KPM untuk Kumpulan B."
+    },
+    {
+      "id": "deepavali-cuti-b-swk",
+      "start": "2027-10-28",
+      "end": "2027-10-28",
+      "scope": "B",
+      "category": "Cuti Tambahan KPM",
+      "summary": "Cuti Tambahan KPM (Deepavali) — Sarawak sahaja",
+      "description": "28.10.2027 (Khamis) — Negeri Sarawak sahaja. Satu (1) hari Cuti Tambahan KPM untuk Kumpulan B (Sarawak sahaja)."
+    },
+    {
+      "id": "tahun-baharu",
+      "start": "2027-01-01",
+      "end": "2027-01-01",
+      "scope": "both",
+      "category": "Cuti Umum",
+      "summary": "Tahun Baharu 2027",
+      "description": "Cuti umum Tahun Baharu — 1 Januari 2027 (Jumaat)."
+    },
+    {
+      "id": "israk-mikraj-jan",
+      "start": "2027-01-06",
+      "end": "2027-01-06",
+      "scope": "both",
+      "category": "Cuti Umum",
+      "summary": "Israk & Mikraj",
+      "description": "6 Januari 2027 (Rabu)."
+    },
+    {
+      "id": "thaipusam",
+      "start": "2027-01-22",
+      "end": "2027-01-22",
+      "scope": "both",
+      "category": "Cuti Umum",
+      "summary": "Thaipusam",
+      "description": "22 Januari 2027 (Jumaat)."
+    },
+    {
+      "id": "tahun-baru-cina",
+      "start": "2027-02-06",
+      "end": "2027-02-07",
+      "scope": "both",
+      "category": "Cuti Umum",
+      "summary": "Tahun Baru Cina",
+      "description": "Cuti Perayaan Tahun Baru Cina — 6–7 Februari 2027 (Sabtu–Ahad)."
+    },
+    {
+      "id": "nuzul-al-quran",
+      "start": "2027-02-24",
+      "end": "2027-02-24",
+      "scope": "both",
+      "category": "Cuti Umum",
+      "summary": "Nuzul Al-Quran",
+      "description": "24 Februari 2027 (Rabu)."
+    },
+    {
+      "id": "hari-raya-aidilfitri",
+      "start": "2027-03-10",
+      "end": "2027-03-11",
+      "scope": "both",
+      "category": "Cuti Umum",
+      "summary": "Hari Raya Aidilfitri",
+      "description": "Cuti Perayaan Hari Raya Aidilfitri — 10–11 Mac 2027 (Rabu–Khamis)."
+    },
+    {
+      "id": "hari-pekerja",
+      "start": "2027-05-01",
+      "end": "2027-05-01",
+      "scope": "both",
+      "category": "Cuti Umum",
+      "summary": "Hari Pekerja",
+      "description": "1 Mei 2027 (Sabtu)."
+    },
+    {
+      "id": "hari-raya-aidiladha",
+      "start": "2027-05-18",
+      "end": "2027-05-18",
+      "scope": "both",
+      "category": "Cuti Umum",
+      "summary": "Hari Raya Aidiladha",
+      "description": "18 Mei 2027 (Selasa)."
+    },
+    {
+      "id": "wesak-day",
+      "start": "2027-05-20",
+      "end": "2027-05-20",
+      "scope": "both",
+      "category": "Cuti Umum",
+      "summary": "Wesak Day",
+      "description": "20 Mei 2027 (Khamis)."
+    },
+    {
+      "id": "awal-muharam",
+      "start": "2027-06-06",
+      "end": "2027-06-06",
+      "scope": "both",
+      "category": "Cuti Umum",
+      "summary": "Awal Muharam",
+      "description": "6 Jun 2027 (Ahad)."
+    },
+    {
+      "id": "agong-birthday",
+      "start": "2027-06-07",
+      "end": "2027-06-07",
+      "scope": "both",
+      "category": "Cuti Umum",
+      "summary": "Hari Keputeraan YDP Agong",
+      "description": "7 Jun 2027 (Isnin)."
+    },
+    {
+      "id": "maulidur-rasul",
+      "start": "2027-08-15",
+      "end": "2027-08-15",
+      "scope": "both",
+      "category": "Cuti Umum",
+      "summary": "Maulidur Rasul",
+      "description": "15 Ogos 2027 (Ahad)."
+    },
+    {
+      "id": "hari-kebangsaan",
+      "start": "2027-08-31",
+      "end": "2027-08-31",
+      "scope": "both",
+      "category": "Cuti Umum",
+      "summary": "Hari Kebangsaan",
+      "description": "31 Ogos 2027 (Selasa)."
+    },
+    {
+      "id": "hari-malaysia",
+      "start": "2027-09-16",
+      "end": "2027-09-16",
+      "scope": "both",
+      "category": "Cuti Umum",
+      "summary": "Hari Malaysia",
+      "description": "16 September 2027 (Khamis)."
+    },
+    {
+      "id": "deepavali",
+      "start": "2027-10-28",
+      "end": "2027-10-28",
+      "scope": "both",
+      "category": "Cuti Umum",
+      "summary": "Deepavali",
+      "description": "28 Oktober 2027 (Khamis). Cuti umum (kecuali Sarawak)."
+    },
+    {
+      "id": "hari-krismas",
+      "start": "2027-12-25",
+      "end": "2027-12-25",
+      "scope": "both",
+      "category": "Cuti Umum",
+      "summary": "Hari Krismas",
+      "description": "25 Disember 2027 (Sabtu)."
+    },
+    {
+      "id": "israk-mikraj-dec",
+      "start": "2027-12-26",
+      "end": "2027-12-26",
+      "scope": "both",
+      "category": "Cuti Umum",
+      "summary": "Israk & Mikraj",
+      "description": "26 Disember 2027 (Ahad)."
+    },
+    {
+      "id": "hari-ibu",
+      "start": "2027-05-09",
+      "end": "2027-05-09",
+      "scope": "both",
+      "category": "Sambutan",
+      "summary": "Hari Ibu",
+      "description": "9 Mei 2027 (Ahad)."
+    },
+    {
+      "id": "hari-guru",
+      "start": "2027-05-16",
+      "end": "2027-05-16",
+      "scope": "both",
+      "category": "Sambutan",
+      "summary": "Hari Guru",
+      "description": "16 Mei 2027 (Ahad)."
+    },
+    {
+      "id": "hari-bapa",
+      "start": "2027-06-20",
+      "end": "2027-06-20",
+      "scope": "both",
+      "category": "Sambutan",
+      "summary": "Hari Bapa",
+      "description": "20 Jun 2027 (Ahad)."
+    },
+    {
+      "id": "sultan-terengganu-pertabalan",
+      "start": "2027-03-04",
+      "end": "2027-03-04",
+      "scope": "A",
+      "category": "Cuti Umum",
+      "summary": "Ulang Tahun Pertabalan Sultan Terengganu (Terengganu)",
+      "description": "Cuti umum negeri Terengganu — 4 Mac 2027 (Khamis)."
+    },
+    {
+      "id": "sultan-terengganu-birthday",
+      "start": "2027-04-26",
+      "end": "2027-04-26",
+      "scope": "A",
+      "category": "Cuti Umum",
+      "summary": "Hari Keputeraan Sultan Terengganu (Terengganu)",
+      "description": "Cuti umum negeri Terengganu — 26 April 2027 (Isnin)."
+    },
+    {
+      "id": "sultan-kedah-birthday",
+      "start": "2027-06-20",
+      "end": "2027-06-20",
+      "scope": "A",
+      "category": "Cuti Umum",
+      "summary": "Hari Keputeraan Sultan Kedah (Kedah)",
+      "description": "Cuti umum negeri Kedah — 20 Jun 2027 (Ahad)."
+    },
+    {
+      "id": "sultan-kelantan-birthday",
+      "start": "2027-09-29",
+      "end": "2027-09-30",
+      "scope": "A",
+      "category": "Cuti Umum",
+      "summary": "Hari Keputeraan Sultan Kelantan (Kelantan)",
+      "description": "Cuti umum negeri Kelantan — 29–30 September 2027 (Rabu–Khamis)."
+    },
+    {
+      "id": "nsembilan-yangdipertuan-besar",
+      "start": "2027-01-14",
+      "end": "2027-01-14",
+      "scope": "B",
+      "category": "Cuti Umum",
+      "summary": "Hari Keputeraan Yg. Di-Pertuan Besar Negeri Sembilan (Negeri Sembilan)",
+      "description": "Cuti umum negeri Negeri Sembilan — 14 Januari 2027 (Khamis)."
+    },
+    {
+      "id": "wilayah-persekutuan",
+      "start": "2027-02-01",
+      "end": "2027-02-01",
+      "scope": "B",
+      "category": "Cuti Umum",
+      "summary": "Hari Wilayah Persekutuan (W.P. Kuala Lumpur, Labuan & Putrajaya)",
+      "description": "Cuti umum Wilayah Persekutuan — 1 Februari 2027 (Isnin)."
+    },
+    {
+      "id": "sultan-johor-birthday",
+      "start": "2027-03-23",
+      "end": "2027-03-23",
+      "scope": "B",
+      "category": "Cuti Umum",
+      "summary": "Hari Keputeraan Sultan Johor (Johor)",
+      "description": "Cuti umum negeri Johor — 23 Mac 2027 (Selasa)."
+    },
+    {
+      "id": "tyt-sabah-birthday",
+      "start": "2027-03-30",
+      "end": "2027-03-30",
+      "scope": "B",
+      "category": "Cuti Umum",
+      "summary": "Hari Kelahiran TYT Sabah (Sabah)",
+      "description": "Cuti umum negeri Sabah — 30 Mac 2027 (Selasa)."
+    },
+    {
+      "id": "raja-perlis-birthday",
+      "start": "2027-05-17",
+      "end": "2027-05-17",
+      "scope": "B",
+      "category": "Cuti Umum",
+      "summary": "Hari Keputeraan Raja Perlis (Perlis)",
+      "description": "Cuti umum negeri Perlis — 17 Mei 2027 (Isnin)."
+    },
+    {
+      "id": "hari-hol-pahang",
+      "start": "2027-05-22",
+      "end": "2027-05-22",
+      "scope": "B",
+      "category": "Cuti Umum",
+      "summary": "Hari Hol Negeri Pahang (Pahang)",
+      "description": "Cuti umum negeri Pahang — 22 Mei 2027 (Sabtu)."
+    },
+    {
+      "id": "pesta-keamatan",
+      "start": "2027-05-30",
+      "end": "2027-05-31",
+      "scope": "B",
+      "category": "Cuti Umum",
+      "summary": "Pesta Keamatan (Sabah & W.P. Labuan)",
+      "description": "Cuti umum Sabah & W.P. Labuan — 30–31 Mei 2027 (Ahad–Isnin)."
+    },
+    {
+      "id": "hari-gawai",
+      "start": "2027-06-01",
+      "end": "2027-06-02",
+      "scope": "B",
+      "category": "Cuti Umum",
+      "summary": "Hari Gawai (Sarawak)",
+      "description": "Cuti umum Sarawak — 1–2 Jun 2027 (Selasa–Rabu)."
+    },
+    {
+      "id": "georgetown-heritage",
+      "start": "2027-07-07",
+      "end": "2027-07-07",
+      "scope": "B",
+      "category": "Cuti Umum",
+      "summary": "Hari Warisan Dunia Georgetown (Pulau Pinang)",
+      "description": "Cuti umum negeri Pulau Pinang — 7 Julai 2027 (Rabu)."
+    },
+    {
+      "id": "tyt-penang-birthday",
+      "start": "2027-07-10",
+      "end": "2027-07-10",
+      "scope": "B",
+      "category": "Cuti Umum",
+      "summary": "Hari Kelahiran TYT Pulau Pinang (Pulau Pinang)",
+      "description": "Cuti umum negeri Pulau Pinang — 10 Julai 2027 (Sabtu)."
+    },
+    {
+      "id": "sultan-iskandar-hol",
+      "start": "2027-07-11",
+      "end": "2027-07-11",
+      "scope": "B",
+      "category": "Cuti Umum",
+      "summary": "Hari Hol Almarhum Sultan Iskandar (Johor)",
+      "description": "Cuti umum negeri Johor — 11 Julai 2027 (Ahad)."
+    },
+    {
+      "id": "hari-sarawak",
+      "start": "2027-07-22",
+      "end": "2027-07-22",
+      "scope": "B",
+      "category": "Cuti Umum",
+      "summary": "Hari Sarawak (Sarawak)",
+      "description": "Cuti umum negeri Sarawak — 22 Julai 2027 (Khamis)."
+    },
+    {
+      "id": "sultan-pahang-birthday",
+      "start": "2027-07-30",
+      "end": "2027-07-30",
+      "scope": "B",
+      "category": "Cuti Umum",
+      "summary": "Hari Keputeraan Sultan Pahang (Pahang)",
+      "description": "Cuti umum negeri Pahang — 30 Julai 2027 (Jumaat)."
+    },
+    {
+      "id": "tyt-melaka-birthday",
+      "start": "2027-08-24",
+      "end": "2027-08-24",
+      "scope": "B",
+      "category": "Cuti Umum",
+      "summary": "Hari Kelahiran TYT Melaka (Melaka)",
+      "description": "Cuti umum negeri Melaka — 24 Ogos 2027 (Selasa)."
+    },
+    {
+      "id": "tyt-sarawak-birthday",
+      "start": "2027-10-09",
+      "end": "2027-10-09",
+      "scope": "B",
+      "category": "Cuti Umum",
+      "summary": "Hari Kelahiran TYT Sarawak (Sarawak)",
+      "description": "Cuti umum negeri Sarawak — 9 Oktober 2027 (Sabtu)."
+    },
+    {
+      "id": "sultan-perak-birthday",
+      "start": "2027-11-05",
+      "end": "2027-11-05",
+      "scope": "B",
+      "category": "Cuti Umum",
+      "summary": "Hari Keputeraan Sultan Perak (Perak)",
+      "description": "Cuti umum negeri Perak — 5 November 2027 (Jumaat)."
+    },
+    {
+      "id": "sultan-selangor-birthday",
+      "start": "2027-12-11",
+      "end": "2027-12-11",
+      "scope": "B",
+      "category": "Cuti Umum",
+      "summary": "Hari Keputeraan Sultan Selangor (Selangor)",
+      "description": "Cuti umum negeri Selangor — 11 Disember 2027 (Sabtu)."
+    },
+    {
+      "id": "gaji-2027-01-25",
+      "start": "2027-01-25",
+      "end": "2027-01-25",
+      "scope": "both",
+      "category": "Pembayaran",
+      "summary": "Bayaran Gaji Penjawat Awam",
+      "description": "Bayaran Gaji Penjawat Awam — 2027-01-25."
+    },
+    {
+      "id": "gaji-2027-02-25",
+      "start": "2027-02-25",
+      "end": "2027-02-25",
+      "scope": "both",
+      "category": "Pembayaran",
+      "summary": "Bayaran Gaji Penjawat Awam",
+      "description": "Bayaran Gaji Penjawat Awam — 2027-02-25."
+    },
+    {
+      "id": "gaji-2027-03-25",
+      "start": "2027-03-25",
+      "end": "2027-03-25",
+      "scope": "both",
+      "category": "Pembayaran",
+      "summary": "Bayaran Gaji Penjawat Awam",
+      "description": "Bayaran Gaji Penjawat Awam — 2027-03-25."
+    },
+    {
+      "id": "gaji-2027-04-22",
+      "start": "2027-04-22",
+      "end": "2027-04-22",
+      "scope": "both",
+      "category": "Pembayaran",
+      "summary": "Bayaran Gaji Penjawat Awam",
+      "description": "Bayaran Gaji Penjawat Awam — 2027-04-22."
+    },
+    {
+      "id": "gaji-2027-05-12",
+      "start": "2027-05-12",
+      "end": "2027-05-12",
+      "scope": "both",
+      "category": "Pembayaran",
+      "summary": "Bayaran Gaji Penjawat Awam",
+      "description": "Bayaran Gaji Penjawat Awam — 2027-05-12."
+    },
+    {
+      "id": "gaji-2027-06-17",
+      "start": "2027-06-17",
+      "end": "2027-06-17",
+      "scope": "both",
+      "category": "Pembayaran",
+      "summary": "Bayaran Gaji Penjawat Awam",
+      "description": "Bayaran Gaji Penjawat Awam — 2027-06-17."
+    },
+    {
+      "id": "gaji-2027-07-21",
+      "start": "2027-07-21",
+      "end": "2027-07-21",
+      "scope": "both",
+      "category": "Pembayaran",
+      "summary": "Bayaran Gaji Penjawat Awam",
+      "description": "Bayaran Gaji Penjawat Awam — 2027-07-21."
+    },
+    {
+      "id": "gaji-2027-08-25",
+      "start": "2027-08-25",
+      "end": "2027-08-25",
+      "scope": "both",
+      "category": "Pembayaran",
+      "summary": "Bayaran Gaji Penjawat Awam",
+      "description": "Bayaran Gaji Penjawat Awam — 2027-08-25."
+    },
+    {
+      "id": "gaji-2027-09-23",
+      "start": "2027-09-23",
+      "end": "2027-09-23",
+      "scope": "both",
+      "category": "Pembayaran",
+      "summary": "Bayaran Gaji Penjawat Awam",
+      "description": "Bayaran Gaji Penjawat Awam — 2027-09-23."
+    },
+    {
+      "id": "gaji-2027-10-21",
+      "start": "2027-10-21",
+      "end": "2027-10-21",
+      "scope": "both",
+      "category": "Pembayaran",
+      "summary": "Bayaran Gaji Penjawat Awam",
+      "description": "Bayaran Gaji Penjawat Awam — 2027-10-21."
+    },
+    {
+      "id": "gaji-2027-11-25",
+      "start": "2027-11-25",
+      "end": "2027-11-25",
+      "scope": "both",
+      "category": "Pembayaran",
+      "summary": "Bayaran Gaji Penjawat Awam",
+      "description": "Bayaran Gaji Penjawat Awam — 2027-11-25."
+    },
+    {
+      "id": "gaji-2027-12-20",
+      "start": "2027-12-20",
+      "end": "2027-12-20",
+      "scope": "both",
+      "category": "Pembayaran",
+      "summary": "Bayaran Gaji Penjawat Awam",
+      "description": "Bayaran Gaji Penjawat Awam — 2027-12-20."
+    },
+    {
+      "id": "pencen-2027-01-21",
+      "start": "2027-01-21",
+      "end": "2027-01-21",
+      "scope": "both",
+      "category": "Pembayaran",
+      "summary": "Bayaran Pencen Bulanan Pesara",
+      "description": "Bayaran Pencen Bulanan Pesara — 2027-01-21."
+    },
+    {
+      "id": "pencen-2027-02-19",
+      "start": "2027-02-19",
+      "end": "2027-02-19",
+      "scope": "both",
+      "category": "Pembayaran",
+      "summary": "Bayaran Pencen Bulanan Pesara",
+      "description": "Bayaran Pencen Bulanan Pesara — 2027-02-19."
+    },
+    {
+      "id": "pencen-2027-03-19",
+      "start": "2027-03-19",
+      "end": "2027-03-19",
+      "scope": "both",
+      "category": "Pembayaran",
+      "summary": "Bayaran Pencen Bulanan Pesara",
+      "description": "Bayaran Pencen Bulanan Pesara — 2027-03-19."
+    },
+    {
+      "id": "pencen-2027-04-20",
+      "start": "2027-04-20",
+      "end": "2027-04-20",
+      "scope": "both",
+      "category": "Pembayaran",
+      "summary": "Bayaran Pencen Bulanan Pesara",
+      "description": "Bayaran Pencen Bulanan Pesara — 2027-04-20."
+    },
+    {
+      "id": "pencen-2027-05-11",
+      "start": "2027-05-11",
+      "end": "2027-05-11",
+      "scope": "both",
+      "category": "Pembayaran",
+      "summary": "Bayaran Pencen Bulanan Pesara",
+      "description": "Bayaran Pencen Bulanan Pesara — 2027-05-11."
+    },
+    {
+      "id": "pencen-2027-06-15",
+      "start": "2027-06-15",
+      "end": "2027-06-15",
+      "scope": "both",
+      "category": "Pembayaran",
+      "summary": "Bayaran Pencen Bulanan Pesara",
+      "description": "Bayaran Pencen Bulanan Pesara — 2027-06-15."
+    },
+    {
+      "id": "pencen-2027-07-20",
+      "start": "2027-07-20",
+      "end": "2027-07-20",
+      "scope": "both",
+      "category": "Pembayaran",
+      "summary": "Bayaran Pencen Bulanan Pesara",
+      "description": "Bayaran Pencen Bulanan Pesara — 2027-07-20."
+    },
+    {
+      "id": "pencen-2027-08-20",
+      "start": "2027-08-20",
+      "end": "2027-08-20",
+      "scope": "both",
+      "category": "Pembayaran",
+      "summary": "Bayaran Pencen Bulanan Pesara",
+      "description": "Bayaran Pencen Bulanan Pesara — 2027-08-20."
+    },
+    {
+      "id": "pencen-2027-09-21",
+      "start": "2027-09-21",
+      "end": "2027-09-21",
+      "scope": "both",
+      "category": "Pembayaran",
+      "summary": "Bayaran Pencen Bulanan Pesara",
+      "description": "Bayaran Pencen Bulanan Pesara — 2027-09-21."
+    },
+    {
+      "id": "pencen-2027-10-19",
+      "start": "2027-10-19",
+      "end": "2027-10-19",
+      "scope": "both",
+      "category": "Pembayaran",
+      "summary": "Bayaran Pencen Bulanan Pesara",
+      "description": "Bayaran Pencen Bulanan Pesara — 2027-10-19."
+    },
+    {
+      "id": "pencen-2027-11-19",
+      "start": "2027-11-19",
+      "end": "2027-11-19",
+      "scope": "both",
+      "category": "Pembayaran",
+      "summary": "Bayaran Pencen Bulanan Pesara",
+      "description": "Bayaran Pencen Bulanan Pesara — 2027-11-19."
+    },
+    {
+      "id": "pencen-2027-12-17",
+      "start": "2027-12-17",
+      "end": "2027-12-17",
+      "scope": "both",
+      "category": "Pembayaran",
+      "summary": "Bayaran Pencen Bulanan Pesara",
+      "description": "Bayaran Pencen Bulanan Pesara — 2027-12-17."
+    }
+  ]
+}
