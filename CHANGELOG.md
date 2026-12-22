@@ -4,9 +4,14 @@ All notable changes to this project are documented in this file. Versions follow
 
 ## [Unreleased]
 
+## [v1.0.1] — 2026-12-22
+
+Patch release: calendar files are unchanged and byte-identical to v1.0; adds the legal notice, preview default/remembering and documentation updates.
+
 ### Added
 
 - `NOTICE.md` — legal notice covering unofficial status, sources/attribution, accuracy disclaimer, copyright and licence scope, privacy, and corrections/takedown requests
+- `docs/releases/v1.0.1.md` — v1.0.1 release notes
 
 ### Changed
 
@@ -14,6 +19,7 @@ All notable changes to this project are documented in this file. Versions follow
 - Interactive preview footer now carries an unofficial/no-endorsement disclaimer and a Legal notice link; preview PNGs regenerated
 - Interactive preview now defaults to **Kumpulan B** and remembers the selected kumpulan in `localStorage`
 - README preview now shows Kumpulan B first (Kumpulan A under a collapsible block)
+- Download and release links updated to v1.0.1
 
 ## [v1.0] — 2026-12-22
 
