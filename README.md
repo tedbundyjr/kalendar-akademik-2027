@@ -2,7 +2,7 @@
 
 Downloadable all-day iCalendar (`.ics`) files for the Malaysian school academic calendar 2027 (Kementerian Pendidikan Malaysia), split by school group.
 
-**Release:** [v0.9](https://github.com/tedbundyjr/kalendar-akademik-2027/releases/tag/v0.9) — first public preview. See [CHANGELOG.md](CHANGELOG.md) and [docs/RELEASE_PLAN.md](docs/RELEASE_PLAN.md).
+**Release:** [v1.0](https://github.com/tedbundyjr/kalendar-akademik-2027/releases/tag/v1.0) — stable release. See [CHANGELOG.md](CHANGELOG.md) and [docs/releases/v1.0.md](docs/releases/v1.0.md).
 
 ## Calendars
 
@@ -80,7 +80,7 @@ Import into its own calendar (for example **"Kalendar Akademik 2027 — Kumpulan
 
 ### macOS Calendar app
 
-1. **Download the `.ics`** — click the file link above, then **Download raw file** (or get it from the [v0.9 release](https://github.com/tedbundyjr/kalendar-akademik-2027/releases/tag/v0.9)). It saves in `Downloads`.
+1. **Download the `.ics`** — click the file link above, then **Download raw file** (or get it from the [v1.0 release](https://github.com/tedbundyjr/kalendar-akademik-2027/releases/tag/v1.0)). It saves in `Downloads`.
 2. **Create a dedicated calendar** (recommended): open **Calendar** → `File → New Calendar` → name it `Kalendar Akademik 2027 — Kumpulan A` (or B) and pick a colour.
 3. **Import** — double-click the `.ics` in Finder (or in Calendar: `File → Import…`), select the new calendar under **Add to Calendar**, then click **Import**.
 4. **Confirm** — the dialog reports 57 events (Kumpulan A) or 71 events (Kumpulan B). Click **OK**.
@@ -91,7 +91,7 @@ Import into its own calendar (for example **"Kalendar Akademik 2027 — Kumpulan
 
 Import on a computer browser (the phone app cannot import `.ics` files).
 
-1. **Download the `.ics`** for your kumpulan (link above or [v0.9 release asset](https://github.com/tedbundyjr/kalendar-akademik-2027/releases/tag/v0.9)).
+1. **Download the `.ics`** for your kumpulan (link above or [v1.0 release asset](https://github.com/tedbundyjr/kalendar-akademik-2027/releases/tag/v1.0)).
 2. **Create a dedicated calendar** — open [calendar.google.com](https://calendar.google.com), click **+** beside **Other calendars** → **Create new calendar**, name it `Kalendar Akademik 2027 — Kumpulan A` (or B), set time zone to `Kuala Lumpur (GMT+08:00)`, click **Create calendar**.
 3. **Open import** — gear ⚙ → **Settings** → **Import & export**.
 4. **Import** — under *Import* click **Select file from your computer**, choose the `.ics`, set **Add to calendar** to your new calendar, click **Import**.
@@ -121,8 +121,10 @@ All dates are all-day events; no alarms or reminders are attached.
 │   ├── index.html                # GitHub Pages redirect to preview.html
 │   ├── preview-kumpulan-a.png    # README preview image — Kumpulan A
 │   ├── preview-kumpulan-b.png    # README preview image — Kumpulan B
-│   ├── RELEASE_PLAN.md           # v0.9 release checklist and commands
-│   └── releases/v0.9.md          # GitHub Release notes draft
+│   ├── RELEASE_PLAN.md           # v0.9 release checklist (historical)
+│   └── releases/
+│       ├── v0.9.md               # v0.9 release notes
+│       └── v1.0.md               # v1.0 release notes
 ├── tools/
 │   ├── build.py                  # deterministic ICS builder
 │   └── validate.py               # RFC 5545 + data consistency checks

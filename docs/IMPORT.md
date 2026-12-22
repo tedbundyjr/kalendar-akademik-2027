@@ -7,7 +7,7 @@ Pick the calendar for your school's kumpulan, import it into a dedicated calenda
 | **Kumpulan A** — Kedah, Kelantan, Terengganu | [Kalendar-Akademik-2027-Kumpulan-A.ics](../calendars/Kalendar-Akademik-2027-Kumpulan-A.ics) | 57 |
 | **Kumpulan B** — all other states and W.P. | [Kalendar-Akademik-2027-Kumpulan-B.ics](../calendars/Kalendar-Akademik-2027-Kumpulan-B.ics) | 71 |
 
-You can also download them from the [v0.9 release](https://github.com/tedbundyjr/kalendar-akademik-2027/releases/tag/v0.9).
+You can also download them from the [v1.0 release](https://github.com/tedbundyjr/kalendar-akademik-2027/releases/tag/v1.0).
 
 > Kumpulan B contains state public holidays for every Kumpulan B state, labelled with the state in the event title (for example "(Johor)" or "(Selangor)"). Only the ones for your state apply; you can delete the rest after import if you prefer.
 

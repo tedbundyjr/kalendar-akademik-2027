@@ -1,5 +1,7 @@
 # v0.9 Release Plan
 
+_Historical: this plan documents the v0.9 preview release. For the stable release, see [docs/releases/v1.0.md](releases/v1.0.md) and [CHANGELOG.md](../CHANGELOG.md)._
+
 **Release:** `v0.9` — first public preview of Kalendar Akademik 2027 (Kumpulan A & B)
 **Planned date:** 2026-12-22
 **Status:** published 2026-12-22 — repository and GitHub Release are live at <https://github.com/tedbundyjr/kalendar-akademik-2027/releases/tag/v0.9> (CI and Release workflows passed).

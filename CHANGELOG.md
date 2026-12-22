@@ -1,19 +1,26 @@
 # Changelog
 
-All notable changes to this project are documented in this file. Versions follow [Semantic Versioning](https://semver.org/); during pre-1.0 (`v0.x`), minor changes may affect output.
+All notable changes to this project are documented in this file. Versions follow [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
+
+## [v1.0] — 2026-12-22
+
+First stable release. The calendar files are unchanged from v0.9 — same 57 / 71 events and identical SHA-256 checksums — with new documentation, previews and the live GitHub Pages site.
 
 ### Added
 
 - `docs/IMPORT.md` — step-by-step import guide for macOS Calendar, Google Calendar, iPhone/iPad and Outlook, plus troubleshooting
-- `docs/preview.html` — standalone interactive preview (toggle Kumpulan A/B, hover/tap any coloured day for event details), also served via GitHub Pages (`docs/index.html` redirects to it)
+- `docs/preview.html` — standalone interactive preview (toggle Kumpulan A/B, hover/tap any coloured day for event details), served via GitHub Pages at <https://tedbundyjr.github.io/kalendar-akademik-2027/preview.html> (`docs/index.html` redirects to it)
 - `docs/preview-kumpulan-a.png` and `docs/preview-kumpulan-b.png` — preview images embedded in README
+- `docs/releases/v1.0.md` — v1.0 release notes
 
 ### Changed
 
-- README "Add to your calendar" section expanded with Google Calendar and macOS Calendar walkthroughs
 - README gained a "Preview" section with the year heatmap and import guide screenshots
+- README "Add to your calendar" section expanded with Google Calendar and macOS Calendar walkthroughs
+- Download and release links updated to v1.0
+- Repository homepage set to the live interactive preview
 
 ## [v0.9] — 2026-12-22
 
