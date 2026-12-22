@@ -1,0 +1,30 @@
+# Changelog
+
+All notable changes to this project are documented in this file. Versions follow [Semantic Versioning](https://semver.org/); during pre-1.0 (`v0.x`), minor changes may affect output.
+
+## [Unreleased]
+
+## [v0.9] — 2026-12-22
+
+First public preview.
+
+### Added
+
+- **Kumpulan A** iCal calendar (Kedah, Kelantan, Terengganu) — 57 all-day events
+- **Kumpulan B** iCal calendar (Johor, Melaka, Negeri Sembilan, Pahang, Perak, Perlis, Pulau Pinang, Sabah, Sarawak, Selangor, W.P. Kuala Lumpur, W.P. Labuan, W.P. Putrajaya) — 71 all-day events
+- 83 unique source events in `data/events-2027.json` covering:
+  - school session start (4 Januari 2027) and term breaks: Cuti Penggal 1, Cuti Pertengahan Tahun, Cuti Penggal 2 and Cuti Akhir Persekolahan (group-specific dates)
+  - KPM additional/festival school leave (Tahun Baru Cina, Hari Raya Aidilfitri, Deepavali incl. Sarawak)
+  - national and state public holidays for each group
+  - observances (Hari Ibu, Hari Guru, Hari Bapa)
+  - monthly salary and pension payment dates (12 each)
+- Deterministic builder (`tools/build.py`) and validator (`tools/validate.py`) with RFC 5545 checks, CRLF/folding checks, data-equality checks and optional `icalendar` parser check
+- GitHub Actions CI (`ci.yml`) and tag-triggered release workflow (`release.yml`)
+- Documentation: README, source notes (`docs/SOURCE.md`), v0.9 release notes and release plan
+- MIT licence
+
+### Notes
+
+- Event counts differ between groups because state public holidays are assigned only to the group that contains the state (Kumpulan B covers 10 states + 3 Federal Territories), and Kumpulan B has two Deepavali school-holiday events (27 & 29 Okt) versus one for Kumpulan A (27 Okt).
+- Kumpulan B includes state holidays for all Kumpulan B states, labelled by state; filter to your own state after import if desired.
+- Not affiliated with Kementerian Pendidikan Malaysia. Official circulars prevail.
