@@ -54,14 +54,38 @@ State public holidays are included with the state name in the event title and ar
 
 Because Kumpulan B covers 10 states and 3 Federal Territories, its file includes state holidays for all of them. Filter to your own state after import if you prefer a single calendar.
 
-## How to import
+## Add to your calendar
 
-Each file opens as a separate calendar; importing it into its own calendar (for example **"Kalendar Akademik 2027 — Kumpulan A"**) keeps it easy to show or hide.
+Pick the file for your school group:
 
-- **macOS Calendar**: `File → Import…` (or double-click the `.ics`), then choose a new calendar.
-- **iPhone / iPad**: save the `.ics` to Files, tap it, then choose **Add All**.
-- **Google Calendar**: Settings → *Import & export* → *Import*; create a dedicated calendar first if possible.
-- **Outlook**: Add calendar → *Import from file*.
+| Your school | File | Events |
+|---|---|---:|
+| **Kumpulan A** — Kedah, Kelantan, Terengganu | [Kalendar-Akademik-2027-Kumpulan-A.ics](calendars/Kalendar-Akademik-2027-Kumpulan-A.ics) | 57 |
+| **Kumpulan B** — all other states and W.P. | [Kalendar-Akademik-2027-Kumpulan-B.ics](calendars/Kalendar-Akademik-2027-Kumpulan-B.ics) | 71 |
+
+Import into its own calendar (for example **"Kalendar Akademik 2027 — Kumpulan A"**) so you can show, hide or delete it as one calendar.
+
+### macOS Calendar app
+
+1. **Download the `.ics`** — click the file link above, then **Download raw file** (or get it from the [v0.9 release](https://github.com/tedbundyjr/kalendar-akademik-2027/releases/tag/v0.9)). It saves in `Downloads`.
+2. **Create a dedicated calendar** (recommended): open **Calendar** → `File → New Calendar` → name it `Kalendar Akademik 2027 — Kumpulan A` (or B) and pick a colour.
+3. **Import** — double-click the `.ics` in Finder (or in Calendar: `File → Import…`), select the new calendar under **Add to Calendar**, then click **Import**.
+4. **Confirm** — the dialog reports 57 events (Kumpulan A) or 71 events (Kumpulan B). Click **OK**.
+5. **Check 2027** — go to January 2027: **Sesi Persekolahan 2027 Bermula** appears on **4 January 2027**.
+6. **Hide/remove** — tick or untick the calendar in the Calendar sidebar; right-click → **Delete** removes the imported events. An iCloud calendar syncs to iPhone/iPad automatically.
+
+### Google Calendar
+
+Import on a computer browser (the phone app cannot import `.ics` files).
+
+1. **Download the `.ics`** for your kumpulan (link above or [v0.9 release asset](https://github.com/tedbundyjr/kalendar-akademik-2027/releases/tag/v0.9)).
+2. **Create a dedicated calendar** — open [calendar.google.com](https://calendar.google.com), click **+** beside **Other calendars** → **Create new calendar**, name it `Kalendar Akademik 2027 — Kumpulan A` (or B), set time zone to `Kuala Lumpur (GMT+08:00)`, click **Create calendar**.
+3. **Open import** — gear ⚙ → **Settings** → **Import & export**.
+4. **Import** — under *Import* click **Select file from your computer**, choose the `.ics`, set **Add to calendar** to your new calendar, click **Import**.
+5. **Verify** — Google reports 57 (Kumpulan A) or 71 (Kumpulan B) imported events; tick the calendar under **My calendars** to show it.
+6. **Replace/remove** — re-importing the same file creates duplicates; delete the dedicated calendar (`Settings → My calendars → ⋮ → Remove calendar`) and import again if needed.
+
+Full steps for iPhone/iPad, Outlook, and troubleshooting: [docs/IMPORT.md](docs/IMPORT.md).
 
 All dates are all-day events; no alarms or reminders are attached.
 
@@ -79,6 +103,7 @@ All dates are all-day events; no alarms or reminders are attached.
 │   └── events-2027.json          # source of truth for every event
 ├── docs/
 │   ├── SOURCE.md                 # provenance and extraction decisions
+│   ├── IMPORT.md                 # macOS Calendar / Google Calendar import guide
 │   ├── RELEASE_PLAN.md           # v0.9 release checklist and commands
 │   └── releases/v0.9.md          # GitHub Release notes draft
 ├── tools/

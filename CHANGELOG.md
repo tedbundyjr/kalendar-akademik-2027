@@ -4,6 +4,14 @@ All notable changes to this project are documented in this file. Versions follow
 
 ## [Unreleased]
 
+### Added
+
+- `docs/IMPORT.md` — step-by-step import guide for macOS Calendar, Google Calendar, iPhone/iPad and Outlook, plus troubleshooting
+
+### Changed
+
+- README "Add to your calendar" section expanded with Google Calendar and macOS Calendar walkthroughs
+
 ## [v0.9] — 2026-12-22
 
 First public preview.
