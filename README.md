@@ -4,6 +4,10 @@ Downloadable all-day iCalendar (`.ics`) files for the Malaysian school academic 
 
 **Release:** [v1.0](https://github.com/tedbundyjr/kalendar-akademik-2027/releases/tag/v1.0) — stable release. See [CHANGELOG.md](CHANGELOG.md) and [docs/releases/v1.0.md](docs/releases/v1.0.md).
 
+## Legal notice
+
+Unofficial community compilation — not affiliated with or endorsed by Kementerian Pendidikan Malaysia or any government body. Dates are compiled from public KPM/SPANM circulars and may change; the official circulars and your school's notices prevail. See [NOTICE.md](NOTICE.md) for sources, attribution, accuracy, licence and privacy details.
+
 ## Calendars
 
 | File | Group | States / territories | Events |
@@ -109,6 +113,7 @@ All dates are all-day events; no alarms or reminders are attached.
 ├── README.md
 ├── CHANGELOG.md
 ├── LICENSE
+├── NOTICE.md                     # legal notice: unofficial, sources, accuracy, privacy
 ├── calendars/
 │   ├── Kalendar-Akademik-2027-Kumpulan-A.ics
 │   └── Kalendar-Akademik-2027-Kumpulan-B.ics
@@ -155,7 +160,7 @@ Compiled from the 12-page **Kalendar Akademik 2027** PDF (`KALENDAR AKADEMIK 202
 - Surat Siaran Kementerian Pendidikan Bil. 1 Tahun 2026 — *Kalendar Akademik Tahun 2027 Bagi Sekolah Kerajaan dan Sekolah Bantuan Kerajaan Kementerian Pendidikan*
 - Surat Pekeliling Akauntan Negara Malaysia (SPANM) Bil. 5 Tahun 2026 — *Tarikh dan Peraturan Pembayaran Emolumen Tahun 2027*
 
-See [docs/SOURCE.md](docs/SOURCE.md) for provenance, group definitions and extraction notes.
+See [docs/SOURCE.md](docs/SOURCE.md) for provenance, group definitions and extraction notes, and [NOTICE.md](NOTICE.md) for the full legal notice.
 
 - Not affiliated with or endorsed by Kementerian Pendidikan Malaysia. In case of any discrepancy, the official circular and your school prevail.
 - Dates are factual government calendar data; the build scripts, documentation and compilation are [MIT licensed](LICENSE).

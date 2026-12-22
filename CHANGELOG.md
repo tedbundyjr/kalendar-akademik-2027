@@ -4,8 +4,14 @@ All notable changes to this project are documented in this file. Versions follow
 
 ## [Unreleased]
 
+### Added
+
+- `NOTICE.md` — legal notice covering unofficial status, sources/attribution, accuracy disclaimer, copyright and licence scope, privacy, and corrections/takedown requests
+
 ### Changed
 
+- README gained a "Legal notice" section near the top linking to `NOTICE.md`
+- Interactive preview footer now carries an unofficial/no-endorsement disclaimer and a Legal notice link; preview PNGs regenerated
 - Interactive preview now defaults to **Kumpulan B** and remembers the selected kumpulan in `localStorage`
 - README preview now shows Kumpulan B first (Kumpulan A under a collapsible block)
 
