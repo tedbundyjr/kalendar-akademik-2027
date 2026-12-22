@@ -2,7 +2,7 @@
 
 Downloadable all-day iCalendar (`.ics`) files for the Malaysian school academic calendar 2027 (Kementerian Pendidikan Malaysia), split by school group.
 
-**Release:** [v0.9](docs/releases/v0.9.md) — first public preview. See [CHANGELOG.md](CHANGELOG.md) and [docs/RELEASE_PLAN.md](docs/RELEASE_PLAN.md).
+**Release:** [v0.9](https://github.com/tedbundyjr/kalendar-akademik-2027/releases/tag/v0.9) — first public preview. See [CHANGELOG.md](CHANGELOG.md) and [docs/RELEASE_PLAN.md](docs/RELEASE_PLAN.md).
 
 ## Calendars
 

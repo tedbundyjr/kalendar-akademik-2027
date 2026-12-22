@@ -2,12 +2,12 @@
 
 **Release:** `v0.9` — first public preview of Kalendar Akademik 2027 (Kumpulan A & B)
 **Planned date:** 2026-12-22
-**Status:** local repository prepared and verified; **not yet pushed to GitHub or published**
+**Status:** published 2026-12-22 — repository and GitHub Release are live at <https://github.com/tedbundyjr/kalendar-akademik-2027/releases/tag/v0.9> (CI and Release workflows passed).
 
 ## 1. Release scope
 
-- Repository: `tedbundyjr/kalendar-akademik-2027` (public)
-- Version/tag: `v0.9` (pre-1.0; local annotated tag `v0.9` created at the release commit)
+- Repository: `tedbundyjr/kalendar-akademik-2027` (public) — <https://github.com/tedbundyjr/kalendar-akademik-2027>
+- Version/tag: `v0.9` (pre-1.0; annotated tag `v0.9` created at the release commit)
 - Release type: standard GitHub Release (not a draft, not a pre-release)
 - Release notes: [docs/releases/v0.9.md](releases/v0.9.md)
 - Assets attached to the GitHub Release:
@@ -36,14 +36,17 @@ All changes for v0.9 are in [CHANGELOG.md](../CHANGELOG.md).
 - [x] README, CHANGELOG, LICENSE (MIT), `docs/SOURCE.md`, release notes, release plan
 - [x] CI workflow (`.github/workflows/ci.yml`) and tag-triggered release workflow (`.github/workflows/release.yml`)
 - [x] Local `main` authored on release commit with annotated tag `v0.9`
-- [x] Remote URL configured: `https://github.com/tedbundyjr/kalendar-akademik-2027.git` (repository does not exist on GitHub yet)
+- [x] Remote URL configured: `https://github.com/tedbundyjr/kalendar-akademik-2027.git`
 
-### Before publishing (manual)
+### Publishing (completed 2026-12-22)
 
-- [ ] Manual import smoke test in a real calendar client (see §4)
-- [ ] GitHub authentication confirmed (`gh auth status` / `gh auth login -h github.com`)
-- [ ] Confirm repository name and public visibility
-- [ ] Push `main` and the `v0.9` tag
+- [x] GitHub authentication confirmed via `GITHUB_PERSONAL_ACCESS_TOKEN`
+- [x] Public repository created with description, topics, Issues enabled, Wiki disabled
+- [x] `main` pushed; `CI` workflow passed
+- [x] `v0.9` tag pushed; `Release` workflow passed
+- [x] Release `v0.9` published with both `.ics` assets and release notes; marked Latest
+- [x] Downloaded release assets re-hashed — SHA-256 matches §1
+- [ ] Manual import smoke test in a real calendar client (see §4) — recommended follow-up
 
 ## 3. Publishing steps
 
@@ -110,13 +113,13 @@ Import both files into a scratch calendar (macOS Calendar: `File → Import…`;
 
 ## 5. Post-release verification
 
-- [ ] `CI` workflow passes on `main`
-- [ ] `Release` workflow passes for tag `v0.9`
-- [ ] Release page lists both `.ics` assets; re-download and confirm SHA-256 matches §1 above
-- [ ] Raw file links work from the README:
+- [x] `CI` workflow passes on `main`
+- [x] `Release` workflow passes for tag `v0.9`
+- [x] Release page lists both `.ics` assets; re-downloaded and SHA-256 matches §1 above
+- [x] Raw calendar URLs serve the committed files (CRLF preserved, 57 / 71 events):
   - `https://raw.githubusercontent.com/tedbundyjr/kalendar-akademik-2027/main/calendars/Kalendar-Akademik-2027-Kumpulan-A.ics`
   - `https://raw.githubusercontent.com/tedbundyjr/kalendar-akademik-2027/main/calendars/Kalendar-Akademik-2027-Kumpulan-B.ics`
-- [ ] Release is marked **Latest** on the GitHub Releases page
+- [x] Release is marked **Latest** on the GitHub Releases page
 - [ ] Optional: open a "v0.9 feedback" issue/milestone to collect client-compatibility notes
 
 ## 6. Rollback
