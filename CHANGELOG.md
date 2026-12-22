@@ -4,6 +4,11 @@ All notable changes to this project are documented in this file. Versions follow
 
 ## [Unreleased]
 
+### Changed
+
+- Interactive preview now defaults to **Kumpulan B** and remembers the selected kumpulan in `localStorage`
+- README preview now shows Kumpulan B first (Kumpulan A under a collapsible block)
+
 ## [v1.0] — 2026-12-22
 
 First stable release. The calendar files are unchanged from v0.9 — same 57 / 71 events and identical SHA-256 checksums — with new documentation, previews and the live GitHub Pages site.

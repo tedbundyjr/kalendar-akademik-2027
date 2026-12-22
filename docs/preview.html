@@ -96,8 +96,8 @@
         <div class="title">Malaysian school calendar 2027</div>
       </div>
       <div class="oc-segmented" id="grp" role="group" aria-label="Pilih kumpulan">
-        <button type="button" data-g="A" aria-pressed="true">Kumpulan A</button>
-        <button type="button" data-g="B" aria-pressed="false">Kumpulan B</button>
+        <button type="button" data-g="A" aria-pressed="false">Kumpulan A</button>
+        <button type="button" data-g="B" aria-pressed="true">Kumpulan B</button>
       </div>
     </div>
     <div class="meta" id="meta"></div>
@@ -201,7 +201,23 @@ const rangeDates = function (s, e) {
   return out;
 };
 
-let group = "A";
+const STORAGE_KEY = "kalendar-akademik-2027:preview-kumpulan";
+function loadGroup() {
+  try {
+    const saved = window.localStorage.getItem(STORAGE_KEY);
+    if (saved === "A" || saved === "B") return saved;
+  } catch (e) {}
+  return "B";
+}
+function saveGroup(g) {
+  try { window.localStorage.setItem(STORAGE_KEY, g); } catch (e) {}
+}
+function syncButtons() {
+  document.querySelectorAll("#grp button").forEach(function (b) {
+    b.setAttribute("aria-pressed", b.getAttribute("data-g") === group ? "true" : "false");
+  });
+}
+let group = loadGroup();
 let active = [];
 let dayMap = {};
 let selected = "2027-01-04";
@@ -317,9 +333,8 @@ function renderAll() {
 document.querySelectorAll("#grp button").forEach(function (btn) {
   btn.addEventListener("click", function () {
     group = btn.getAttribute("data-g");
-    document.querySelectorAll("#grp button").forEach(function (b) {
-      b.setAttribute("aria-pressed", b === btn ? "true" : "false");
-    });
+    saveGroup(group);
+    syncButtons();
     renderAll();
   });
 });
@@ -331,6 +346,7 @@ const yearEl = document.getElementById("year");
   });
 });
 renderLegend();
+syncButtons();
 renderAll();
 </script>
 </body>

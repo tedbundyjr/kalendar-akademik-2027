@@ -17,16 +17,16 @@ Choose the file for your school's kumpulan. Each file is self-contained: term br
 
 ## Preview
 
-![Kalendar Akademik 2027 — Kumpulan A preview](docs/preview-kumpulan-a.png)
+![Kalendar Akademik 2027 — Kumpulan B preview](docs/preview-kumpulan-b.png)
 
 <details>
-<summary>Kumpulan B preview (71 events)</summary>
+<summary>Kumpulan A preview (57 events)</summary>
 
-![Kalendar Akademik 2027 — Kumpulan B preview](docs/preview-kumpulan-b.png)
+![Kalendar Akademik 2027 — Kumpulan A preview](docs/preview-kumpulan-a.png)
 
 </details>
 
-Interactive preview: [tedbundyjr.github.io/kalendar-akademik-2027](https://tedbundyjr.github.io/kalendar-akademik-2027/preview.html) — toggle Kumpulan A / B and hover or tap any coloured day to see its events. The standalone page is [`docs/preview.html`](docs/preview.html).
+Interactive preview: [tedbundyjr.github.io/kalendar-akademik-2027](https://tedbundyjr.github.io/kalendar-akademik-2027/preview.html) — opens on **Kumpulan B** by default, remembers your Kumpulan selection in the browser, and shows event details when you hover or tap any coloured day. The standalone page is [`docs/preview.html`](docs/preview.html).
 
 ## What's inside
 
