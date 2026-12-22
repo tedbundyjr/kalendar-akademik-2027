@@ -7,10 +7,13 @@ All notable changes to this project are documented in this file. Versions follow
 ### Added
 
 - `docs/IMPORT.md` — step-by-step import guide for macOS Calendar, Google Calendar, iPhone/iPad and Outlook, plus troubleshooting
+- `docs/preview.html` — standalone interactive preview (toggle Kumpulan A/B, hover/tap any coloured day for event details)
+- `docs/preview-kumpulan-a.png` and `docs/preview-kumpulan-b.png` — preview images embedded in README
 
 ### Changed
 
 - README "Add to your calendar" section expanded with Google Calendar and macOS Calendar walkthroughs
+- README gained a "Preview" section with the year heatmap and import guide screenshots
 
 ## [v0.9] — 2026-12-22
 

@@ -4,3 +4,4 @@
 *.ics -text linguist-language=iCalendar
 
 *.pdf binary
+*.png binary

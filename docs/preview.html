@@ -1,0 +1,337 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kalendar Akademik 2027 — Preview</title>
+<style>
+  :root { color-scheme: light dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: var(--font-sans, system-ui, sans-serif); color: var(--foreground); font-size: 0.86rem; line-height: 1.45; }
+  .wrap { display: flex; flex-direction: column; gap: 10px; width: 100%; }
+  .pane { padding: 12px 14px; }
+  .head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 12px; }
+  .eyebrow { font-size: 0.66rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted-foreground); font-weight: 600; }
+  .title { font-size: 1.05rem; font-weight: 650; letter-spacing: -0.01em; }
+  .meta { margin-top: 7px; color: var(--muted-foreground); font-size: 0.78rem; display: flex; flex-wrap: wrap; gap: 4px 8px; align-items: center; }
+  .meta b { color: var(--foreground); font-weight: 600; }
+  .legend { margin-top: 9px; padding-top: 8px; border-top: 1px solid var(--border); display: flex; flex-wrap: wrap; gap: 4px 11px; font-size: 0.71rem; color: var(--muted-foreground); }
+  .lg { display: inline-flex; align-items: center; gap: 5px; white-space: nowrap; }
+  .dot { width: 8px; height: 8px; border-radius: 50%; flex: 0 0 auto; display: inline-block; }
+  .rowspace { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 2px 10px; margin-bottom: 8px; }
+  .k { font-weight: 650; font-size: 0.86rem; }
+  .hint { color: var(--muted-foreground); font-size: 0.72rem; }
+  .scroller { overflow-x: auto; padding-bottom: 2px; }
+  .year { display: flex; flex-direction: column; gap: 3px; min-width: 540px; }
+  .mrow { display: grid; grid-template-columns: 30px 1fr; gap: 6px; align-items: center; }
+  .mname { font-size: 0.68rem; color: var(--muted-foreground); font-weight: 600; }
+  .days { display: grid; grid-template-columns: repeat(31, minmax(0, 1fr)); gap: 2px; }
+  .day { height: 18px; border-radius: 3px; display: flex; align-items: center; justify-content: center; font-size: 0.55rem; line-height: 1; font-variant-numeric: tabular-nums; color: var(--muted-foreground); background: color-mix(in srgb, var(--foreground) 6%, transparent); user-select: none; }
+  .day.off { background: transparent; }
+  .day.has { cursor: pointer; font-weight: 700; color: #fff; }
+  .day.has.dark { color: #1f1f1f; }
+  .day.sel { outline: 2px solid var(--foreground); outline-offset: 1px; position: relative; z-index: 1; }
+  .detail { margin-top: 9px; padding-top: 9px; border-top: 1px solid var(--border); min-height: 50px; }
+  .d-date { font-weight: 650; font-size: 0.8rem; margin-bottom: 3px; }
+  .d-ev { display: flex; flex-wrap: wrap; align-items: center; gap: 5px 7px; font-size: 0.79rem; margin: 3px 0; }
+  .tag { font-size: 0.63rem; padding: 1px 6px; border-radius: 999px; border: 1px solid var(--border); color: var(--muted-foreground); }
+  .empty { color: var(--muted-foreground); font-size: 0.78rem; }
+  .breaks { display: grid; grid-template-columns: repeat(auto-fit, minmax(235px, 1fr)); gap: 5px 14px; }
+  .brow { display: flex; align-items: baseline; gap: 7px; font-size: 0.8rem; }
+  .brow .dot { position: relative; top: -1px; }
+  .bdate { font-weight: 650; white-space: nowrap; font-variant-numeric: tabular-nums; }
+  .btitle { color: var(--muted-foreground); }
+  .subk { margin: 10px 0 4px; font-size: 0.7rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted-foreground); font-weight: 600; }
+  .leaves { display: grid; gap: 4px; }
+  .lrow { display: flex; flex-wrap: wrap; align-items: baseline; gap: 3px 8px; font-size: 0.78rem; }
+  .ldate { font-weight: 600; white-space: nowrap; font-variant-numeric: tabular-nums; min-width: 104px; }
+  .guide { display: grid; grid-template-columns: repeat(auto-fit, minmax(245px, 1fr)); gap: 12px; }
+  .ghead { font-weight: 650; font-size: 0.8rem; margin-bottom: 4px; display: flex; align-items: center; gap: 5px; }
+  ol.steps { margin: 0; padding-left: 17px; color: var(--muted-foreground); font-size: 0.77rem; }
+  ol.steps li { margin: 2px 0; }
+  ol.steps code { font-family: var(--font-mono, ui-monospace, monospace); font-size: 0.73rem; color: var(--foreground); }
+  .foot { margin-top: 9px; padding-top: 8px; border-top: 1px solid var(--border); font-size: 0.72rem; color: var(--muted-foreground); display: flex; flex-wrap: wrap; gap: 3px 8px; }
+  a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
+  @media (max-width: 480px) { .pane { padding: 10px 11px; } .year { min-width: 520px; } }
+
+  /* Standalone theme (GitHub Pages / local browser) */
+  :root {
+    --foreground: #1f2328;
+    --muted-foreground: #59636e;
+    --border: #d1d9e0;
+    --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif;
+    --font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    --card: #ffffff;
+    --card-foreground: #1f2328;
+    --background: #f6f8fa;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --foreground: #e6edf3;
+      --muted-foreground: #9198a1;
+      --border: #3d444d;
+      --card: #151b23;
+      --card-foreground: #e6edf3;
+      --background: #0d1117;
+    }
+  }
+  html, body { background: var(--background); }
+  body { padding: 16px; -webkit-font-smoothing: antialiased; }
+  .wrap { max-width: 900px; margin: 0 auto; }
+  .oc-box { background: var(--card); color: var(--card-foreground); border: 1px solid var(--border); border-radius: 10px; }
+  .oc-segmented { display: inline-flex; border: 1px solid var(--border); border-radius: 8px; overflow: hidden; background: var(--card); }
+  .oc-segmented button { padding: 4px 11px; font: inherit; font-size: 0.78rem; border: 0; background: transparent; color: inherit; cursor: pointer; }
+  .oc-segmented button[aria-pressed="true"] { background: #e7ebf0; font-weight: 650; }
+  @media (prefers-color-scheme: dark) {
+    .oc-segmented button[aria-pressed="true"] { background: #30363d; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <section class="oc-box pane">
+    <div class="head">
+      <div>
+        <div class="eyebrow">Kalendar Akademik 2027 · Preview</div>
+        <div class="title">Malaysian school calendar 2027</div>
+      </div>
+      <div class="oc-segmented" id="grp" role="group" aria-label="Pilih kumpulan">
+        <button type="button" data-g="A" aria-pressed="true">Kumpulan A</button>
+        <button type="button" data-g="B" aria-pressed="false">Kumpulan B</button>
+      </div>
+    </div>
+    <div class="meta" id="meta"></div>
+    <div class="legend" id="legend"></div>
+  </section>
+
+  <section class="oc-box pane">
+    <div class="rowspace">
+      <div class="k">2027 at a glance</div>
+      <div class="hint">Hover or tap a coloured day to see its events</div>
+    </div>
+    <div class="scroller"><div class="year" id="year"></div></div>
+    <div class="detail" id="detail" aria-live="polite"></div>
+  </section>
+
+  <section class="oc-box pane">
+    <div class="k" id="breaksTitle">Term breaks</div>
+    <div class="breaks" id="breaks" style="margin-top:6px"></div>
+    <div class="subk">KPM additional school leave &amp; festival holidays</div>
+    <div class="leaves" id="leaves"></div>
+  </section>
+
+  <section class="oc-box pane">
+    <div class="k" style="margin-bottom:7px">Add to your calendar</div>
+    <div class="guide">
+      <div>
+        <div class="ghead">macOS Calendar app</div>
+        <ol class="steps">
+          <li>Download the <code>.ics</code> for your kumpulan (<b>Download raw file</b> or from the <a href="https://github.com/tedbundyjr/kalendar-akademik-2027/releases/tag/v0.9" target="_blank" rel="noopener">v0.9 release</a>).</li>
+          <li>Open <b>Calendar</b> → <code>File → New Calendar</code> → name it <i>Kalendar Akademik 2027 — Kumpulan A</i> (or B).</li>
+          <li>Double-click the <code>.ics</code> in Finder (or <code>File → Import…</code>), pick that calendar under <b>Add to Calendar</b>, click <b>Import</b>.</li>
+          <li>Confirm <b>57</b> events (A) / <b>71</b> events (B); open January 2027 — session starts <b>4 Jan 2027</b>.</li>
+        </ol>
+      </div>
+      <div>
+        <div class="ghead">Google Calendar</div>
+        <ol class="steps">
+          <li>Download the <code>.ics</code> on a computer (the phone app cannot import files).</li>
+          <li>On <a href="https://calendar.google.com" target="_blank" rel="noopener">calendar.google.com</a>: <b>+</b> beside <b>Other calendars</b> → <b>Create new calendar</b> → name it <i>Kalendar Akademik 2027 — Kumpulan A</i> (or B) → <b>Create</b>.</li>
+          <li>⚙ → <b>Settings</b> → <b>Import &amp; export</b> → <b>Select file from your computer</b> → choose the <code>.ics</code> → set <b>Add to calendar</b> → <b>Import</b>.</li>
+          <li>Expect <b>57</b> (A) / <b>71</b> (B) events; tick the calendar under <b>My calendars</b>. Re-importing the same file duplicates events.</li>
+        </ol>
+      </div>
+    </div>
+    <div class="foot">
+      <span>Full guide: <a href="https://github.com/tedbundyjr/kalendar-akademik-2027/blob/main/docs/IMPORT.md" target="_blank" rel="noopener">docs/IMPORT.md</a></span>
+      <span>·</span>
+      <span>Files: <a href="https://github.com/tedbundyjr/kalendar-akademik-2027/tree/main/calendars" target="_blank" rel="noopener">calendars/</a></span>
+      <span>·</span>
+      <span>All-day events, no alarms. Kumpulan B includes state holidays for all B states — labelled by state.</span>
+    </div>
+  </section>
+</div>
+
+<script>
+const RAW=[["2027-01-04","2027-01-04","*","Sesi Persekolahan","Sesi Persekolahan 2027 Bermula — Kumpulan {group}"],["2027-03-05","2027-03-13","A","Cuti Penggal","Cuti Penggal 1/2027 — Kumpulan A (9 hari)"],["2027-03-06","2027-03-14","B","Cuti Penggal","Cuti Penggal 1/2027 — Kumpulan B (9 hari)"],["2027-05-21","2027-06-05","A","Cuti Penggal","Cuti Pertengahan Tahun 2027 — Kumpulan A (16 hari)"],["2027-05-22","2027-06-06","B","Cuti Penggal","Cuti Pertengahan Tahun 2027 — Kumpulan B (16 hari)"],["2027-08-27","2027-09-04","A","Cuti Penggal","Cuti Penggal 2/2027 — Kumpulan A (9 hari)"],["2027-08-28","2027-09-05","B","Cuti Penggal","Cuti Penggal 2/2027 — Kumpulan B (9 hari)"],["2027-12-03","2027-12-31","A","Cuti Penggal","Cuti Akhir Persekolahan 2027 — Kumpulan A (29 hari)"],["2027-12-04","2027-12-31","B","Cuti Penggal","Cuti Akhir Persekolahan 2027 — Kumpulan B (28 hari)"],["2027-02-09","2027-02-11","A","Cuti Tambahan KPM","Cuti Tambahan KPM (Tahun Baru Cina) — Kumpulan A"],["2027-02-08","2027-02-08","A","Cuti Tambahan KPM","Cuti Tambahan KPM (Tahun Baru Cina) — Kelantan & Terengganu sahaja"],["2027-02-05","2027-02-05","B","Cuti Tambahan KPM","Cuti Tambahan KPM (Tahun Baru Cina) — Kumpulan B"],["2027-02-09","2027-02-12","B","Cuti Tambahan KPM","Cuti Tambahan KPM (Tahun Baru Cina) — Kumpulan B"],["2027-03-14","2027-03-14","A","Cuti Tambahan KPM","Cuti Tambahan KPM (Hari Raya Aidilfitri) — Kumpulan A"],["2027-10-27","2027-10-27","A","Cuti Perayaan","Cuti Perayaan Deepavali — Kumpulan A"],["2027-10-27","2027-10-27","B","Cuti Perayaan","Cuti Perayaan Deepavali — Kumpulan B"],["2027-10-29","2027-10-29","B","Cuti Perayaan","Cuti Perayaan Deepavali — Kumpulan B"],["2027-10-28","2027-10-28","B","Cuti Tambahan KPM","Cuti Tambahan KPM (Deepavali) — Sarawak sahaja"],["2027-01-01","2027-01-01","*","Cuti Umum","Tahun Baharu 2027"],["2027-01-06","2027-01-06","*","Cuti Umum","Israk & Mikraj"],["2027-01-22","2027-01-22","*","Cuti Umum","Thaipusam"],["2027-02-06","2027-02-07","*","Cuti Umum","Tahun Baru Cina"],["2027-02-24","2027-02-24","*","Cuti Umum","Nuzul Al-Quran"],["2027-03-10","2027-03-11","*","Cuti Umum","Hari Raya Aidilfitri"],["2027-05-01","2027-05-01","*","Cuti Umum","Hari Pekerja"],["2027-05-18","2027-05-18","*","Cuti Umum","Hari Raya Aidiladha"],["2027-05-20","2027-05-20","*","Cuti Umum","Wesak Day"],["2027-06-06","2027-06-06","*","Cuti Umum","Awal Muharam"],["2027-06-07","2027-06-07","*","Cuti Umum","Hari Keputeraan YDP Agong"],["2027-08-15","2027-08-15","*","Cuti Umum","Maulidur Rasul"],["2027-08-31","2027-08-31","*","Cuti Umum","Hari Kebangsaan"],["2027-09-16","2027-09-16","*","Cuti Umum","Hari Malaysia"],["2027-10-28","2027-10-28","*","Cuti Umum","Deepavali"],["2027-12-25","2027-12-25","*","Cuti Umum","Hari Krismas"],["2027-12-26","2027-12-26","*","Cuti Umum","Israk & Mikraj"],["2027-05-09","2027-05-09","*","Sambutan","Hari Ibu"],["2027-05-16","2027-05-16","*","Sambutan","Hari Guru"],["2027-06-20","2027-06-20","*","Sambutan","Hari Bapa"],["2027-03-04","2027-03-04","A","Cuti Umum","Ulang Tahun Pertabalan Sultan Terengganu (Terengganu)"],["2027-04-26","2027-04-26","A","Cuti Umum","Hari Keputeraan Sultan Terengganu (Terengganu)"],["2027-06-20","2027-06-20","A","Cuti Umum","Hari Keputeraan Sultan Kedah (Kedah)"],["2027-09-29","2027-09-30","A","Cuti Umum","Hari Keputeraan Sultan Kelantan (Kelantan)"],["2027-01-14","2027-01-14","B","Cuti Umum","Hari Keputeraan Yg. Di-Pertuan Besar Negeri Sembilan (Negeri Sembilan)"],["2027-02-01","2027-02-01","B","Cuti Umum","Hari Wilayah Persekutuan (W.P. Kuala Lumpur, Labuan & Putrajaya)"],["2027-03-23","2027-03-23","B","Cuti Umum","Hari Keputeraan Sultan Johor (Johor)"],["2027-03-30","2027-03-30","B","Cuti Umum","Hari Kelahiran TYT Sabah (Sabah)"],["2027-05-17","2027-05-17","B","Cuti Umum","Hari Keputeraan Raja Perlis (Perlis)"],["2027-05-22","2027-05-22","B","Cuti Umum","Hari Hol Negeri Pahang (Pahang)"],["2027-05-30","2027-05-31","B","Cuti Umum","Pesta Keamatan (Sabah & W.P. Labuan)"],["2027-06-01","2027-06-02","B","Cuti Umum","Hari Gawai (Sarawak)"],["2027-07-07","2027-07-07","B","Cuti Umum","Hari Warisan Dunia Georgetown (Pulau Pinang)"],["2027-07-10","2027-07-10","B","Cuti Umum","Hari Kelahiran TYT Pulau Pinang (Pulau Pinang)"],["2027-07-11","2027-07-11","B","Cuti Umum","Hari Hol Almarhum Sultan Iskandar (Johor)"],["2027-07-22","2027-07-22","B","Cuti Umum","Hari Sarawak (Sarawak)"],["2027-07-30","2027-07-30","B","Cuti Umum","Hari Keputeraan Sultan Pahang (Pahang)"],["2027-08-24","2027-08-24","B","Cuti Umum","Hari Kelahiran TYT Melaka (Melaka)"],["2027-10-09","2027-10-09","B","Cuti Umum","Hari Kelahiran TYT Sarawak (Sarawak)"],["2027-11-05","2027-11-05","B","Cuti Umum","Hari Keputeraan Sultan Perak (Perak)"],["2027-12-11","2027-12-11","B","Cuti Umum","Hari Keputeraan Sultan Selangor (Selangor)"],["2027-01-25","2027-01-25","*","Pembayaran","Bayaran Gaji Penjawat Awam"],["2027-02-25","2027-02-25","*","Pembayaran","Bayaran Gaji Penjawat Awam"],["2027-03-25","2027-03-25","*","Pembayaran","Bayaran Gaji Penjawat Awam"],["2027-04-22","2027-04-22","*","Pembayaran","Bayaran Gaji Penjawat Awam"],["2027-05-12","2027-05-12","*","Pembayaran","Bayaran Gaji Penjawat Awam"],["2027-06-17","2027-06-17","*","Pembayaran","Bayaran Gaji Penjawat Awam"],["2027-07-21","2027-07-21","*","Pembayaran","Bayaran Gaji Penjawat Awam"],["2027-08-25","2027-08-25","*","Pembayaran","Bayaran Gaji Penjawat Awam"],["2027-09-23","2027-09-23","*","Pembayaran","Bayaran Gaji Penjawat Awam"],["2027-10-21","2027-10-21","*","Pembayaran","Bayaran Gaji Penjawat Awam"],["2027-11-25","2027-11-25","*","Pembayaran","Bayaran Gaji Penjawat Awam"],["2027-12-20","2027-12-20","*","Pembayaran","Bayaran Gaji Penjawat Awam"],["2027-01-21","2027-01-21","*","Pembayaran","Bayaran Pencen Bulanan Pesara"],["2027-02-19","2027-02-19","*","Pembayaran","Bayaran Pencen Bulanan Pesara"],["2027-03-19","2027-03-19","*","Pembayaran","Bayaran Pencen Bulanan Pesara"],["2027-04-20","2027-04-20","*","Pembayaran","Bayaran Pencen Bulanan Pesara"],["2027-05-11","2027-05-11","*","Pembayaran","Bayaran Pencen Bulanan Pesara"],["2027-06-15","2027-06-15","*","Pembayaran","Bayaran Pencen Bulanan Pesara"],["2027-07-20","2027-07-20","*","Pembayaran","Bayaran Pencen Bulanan Pesara"],["2027-08-20","2027-08-20","*","Pembayaran","Bayaran Pencen Bulanan Pesara"],["2027-09-21","2027-09-21","*","Pembayaran","Bayaran Pencen Bulanan Pesara"],["2027-10-19","2027-10-19","*","Pembayaran","Bayaran Pencen Bulanan Pesara"],["2027-11-19","2027-11-19","*","Pembayaran","Bayaran Pencen Bulanan Pesara"],["2027-12-17","2027-12-17","*","Pembayaran","Bayaran Pencen Bulanan Pesara"]];
+const CAT = {
+  "Cuti Penggal": { c: "#0b8043", dark: false },
+  "Cuti Tambahan KPM": { c: "#f9ab00", dark: true },
+  "Cuti Perayaan": { c: "#d93025", dark: false },
+  "Cuti Umum": { c: "#8e24aa", dark: false },
+  "Sesi Persekolahan": { c: "#1a73e8", dark: false },
+  "Sambutan": { c: "#e37400", dark: false },
+  "Pembayaran": { c: "#5f6368", dark: false }
+};
+const ORDER = ["Cuti Penggal", "Cuti Tambahan KPM", "Cuti Perayaan", "Cuti Umum", "Sesi Persekolahan", "Sambutan", "Pembayaran"];
+const MONTHS = ["Jan", "Feb", "Mac", "Apr", "Mei", "Jun", "Jul", "Ogos", "Sep", "Okt", "Nov", "Dis"];
+const MONTHS_LONG = ["Januari", "Februari", "Mac", "April", "Mei", "Jun", "Julai", "Ogos", "September", "Oktober", "November", "Disember"];
+const WEEKDAYS = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"];
+const LABEL = {
+  A: "Kedah · Kelantan · Terengganu",
+  B: "Other states + Federal Territories"
+};
+const EVENTS = RAW.map(function (row) {
+  return { s: row[0], e: row[1], scope: row[2], cat: row[3], sum: row[4] };
+});
+const esc = function (s) {
+  return String(s).replace(/[&<>"]/g, function (ch) {
+    return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[ch];
+  });
+};
+const pad = function (n) { return n < 10 ? "0" + n : "" + n; };
+const daysBetween = function (s, e) {
+  return Math.round((Date.parse(e + "T00:00:00Z") - Date.parse(s + "T00:00:00Z")) / 86400000) + 1;
+};
+const fmtRange = function (s, e) {
+  const a = s.split("-").map(Number), b = e.split("-").map(Number);
+  if (a[0] === b[0] && a[1] === b[1]) {
+    if (a[2] === b[2]) return a[2] + " " + MONTHS[a[1] - 1] + " " + a[0];
+    return a[2] + "–" + b[2] + " " + MONTHS[a[1] - 1] + " " + a[0];
+  }
+  return a[2] + " " + MONTHS[a[1] - 1] + " – " + b[2] + " " + MONTHS[b[1] - 1] + " " + a[0];
+};
+const rangeDates = function (s, e) {
+  const out = [];
+  let t = Date.parse(s + "T00:00:00Z"), end = Date.parse(e + "T00:00:00Z");
+  while (t <= end) {
+    out.push(new Date(t).toISOString().slice(0, 10));
+    t += 86400000;
+  }
+  return out;
+};
+
+let group = "A";
+let active = [];
+let dayMap = {};
+let selected = "2027-01-04";
+
+function eventsFor(g) {
+  return EVENTS.filter(function (ev) { return ev.scope === "*" || ev.scope === g; })
+    .map(function (ev) {
+      return { s: ev.s, e: ev.e, cat: ev.cat, title: ev.sum.replace("{group}", g) };
+    });
+}
+function countBy(list, key) {
+  const out = {};
+  list.forEach(function (ev) { out[ev[key]] = (out[ev[key]] || 0) + 1; });
+  return out;
+}
+function build(g) {
+  active = eventsFor(g);
+  dayMap = {};
+  active.forEach(function (ev) {
+    rangeDates(ev.s, ev.e).forEach(function (ds) {
+      if (!dayMap[ds]) dayMap[ds] = [];
+      dayMap[ds].push(ev);
+    });
+  });
+}
+function dayCat(ds) {
+  const evs = dayMap[ds];
+  if (!evs) return null;
+  let best = null;
+  evs.forEach(function (ev) {
+    if (!best || ORDER.indexOf(ev.cat) < ORDER.indexOf(best)) best = ev.cat;
+  });
+  return best;
+}
+function renderLegend() {
+  document.getElementById("legend").innerHTML = ORDER.map(function (cat) {
+    return '<span class="lg"><span class="dot" style="background:' + CAT[cat].c + '"></span>' + esc(cat) + "</span>";
+  }).join("");
+}
+function renderMeta() {
+  const counts = countBy(active, "cat");
+  document.getElementById("meta").innerHTML =
+    "<span><b>" + esc(LABEL[group]) + "</b></span>" +
+    "<span>·</span><span><b>" + active.length + "</b> events</span>" +
+    "<span>·</span><span><b>" + (counts["Cuti Penggal"] || 0) + "</b> term breaks</span>" +
+    "<span>·</span><span><b>" + (counts["Cuti Umum"] || 0) + "</b> public holidays</span>" +
+    "<span>·</span><span><b>" + (counts["Pembayaran"] || 0) + "</b> payment dates</span>";
+}
+function renderYear() {
+  let out = "";
+  for (let m = 1; m <= 12; m++) {
+    const total = new Date(Date.UTC(2027, m, 0)).getUTCDate();
+    out += '<div class="mrow"><div class="mname">' + MONTHS[m - 1] + '</div><div class="days">';
+    for (let d = 1; d <= total; d++) {
+      const ds = "2027-" + pad(m) + "-" + pad(d);
+      const cat = dayCat(ds);
+      if (cat) {
+        const meta = CAT[cat];
+        out += '<div class="day has' + (meta.dark ? " dark" : "") + '" data-day="' + ds + '" tabindex="0" role="button" aria-label="' +
+          ds + ': ' + esc(cat) + '" title="' + ds + ' — ' + esc(cat) + '" style="background:' + meta.c + '">' + d + "</div>";
+      } else {
+        out += '<div class="day" data-day="' + ds + '">' + d + "</div>";
+      }
+    }
+    out += "</div></div>";
+  }
+  document.getElementById("year").innerHTML = out;
+}
+function showDay(ds) {
+  if (!dayMap[ds]) return;
+  selected = ds;
+  document.querySelectorAll(".day.sel").forEach(function (el) { el.classList.remove("sel"); });
+  const cell = document.querySelector('.day.has[data-day="' + ds + '"]');
+  if (cell) cell.classList.add("sel");
+  const dt = new Date(ds + "T00:00:00Z");
+  const dateLabel = WEEKDAYS[dt.getUTCDay()] + ", " + dt.getUTCDate() + " " + MONTHS_LONG[dt.getUTCMonth()] + " " + dt.getUTCFullYear();
+  const evs = dayMap[ds] || [];
+  const html = '<div class="d-date">' + dateLabel + "</div>" + evs.map(function (ev) {
+    return '<div class="d-ev"><span class="dot" style="background:' + CAT[ev.cat].c + '"></span><span>' +
+      esc(ev.title) + '</span><span class="tag">' + esc(ev.cat) + "</span></div>";
+  }).join("");
+  document.getElementById("detail").innerHTML = html;
+}
+function renderBreaks() {
+  document.getElementById("breaksTitle").textContent = "Term breaks — Kumpulan " + group;
+  const breaks = active.filter(function (ev) { return ev.cat === "Cuti Penggal"; })
+    .sort(function (a, b) { return a.s.localeCompare(b.s); });
+  document.getElementById("breaks").innerHTML = breaks.map(function (ev) {
+    const title = ev.title.split(" — ")[0];
+    return '<div class="brow"><span class="dot" style="background:' + CAT["Cuti Penggal"].c + '"></span>' +
+      '<span class="bdate">' + fmtRange(ev.s, ev.e) + "</span>" +
+      '<span class="btitle">' + esc(title) + " (" + daysBetween(ev.s, ev.e) + " hari)</span></div>";
+  }).join("");
+  const leaves = active.filter(function (ev) { return ev.cat === "Cuti Tambahan KPM" || ev.cat === "Cuti Perayaan"; })
+    .sort(function (a, b) { return a.s.localeCompare(b.s); });
+  document.getElementById("leaves").innerHTML = leaves.map(function (ev) {
+    return '<div class="lrow"><span class="dot" style="background:' + CAT[ev.cat].c + '"></span>' +
+      '<span class="ldate">' + fmtRange(ev.s, ev.e) + "</span>" +
+      "<span>" + esc(ev.title) + "</span></div>";
+  }).join("");
+}
+function renderAll() {
+  build(group);
+  renderMeta();
+  renderYear();
+  renderBreaks();
+  if (!dayMap[selected]) {
+    const first = active.slice().sort(function (a, b) { return a.s.localeCompare(b.s); })[0];
+    selected = first ? first.s : "2027-01-04";
+  }
+  showDay(selected);
+}
+document.querySelectorAll("#grp button").forEach(function (btn) {
+  btn.addEventListener("click", function () {
+    group = btn.getAttribute("data-g");
+    document.querySelectorAll("#grp button").forEach(function (b) {
+      b.setAttribute("aria-pressed", b === btn ? "true" : "false");
+    });
+    renderAll();
+  });
+});
+const yearEl = document.getElementById("year");
+["mouseover", "click", "focusin"].forEach(function (evt) {
+  yearEl.addEventListener(evt, function (e) {
+    const cell = e.target.closest(".day.has");
+    if (cell) showDay(cell.getAttribute("data-day"));
+  });
+});
+renderLegend();
+renderAll();
+</script>
+</body>
+</html>

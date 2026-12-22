@@ -15,6 +15,19 @@ Both groups begin the 2027 school session on **4 January 2027 (Isnin)**.
 
 Choose the file for your school's kumpulan. Each file is self-contained: term breaks, school holiday allocations, public holidays, observances, and monthly salary/pension payment dates.
 
+## Preview
+
+![Kalendar Akademik 2027 — Kumpulan A preview](docs/preview-kumpulan-a.png)
+
+<details>
+<summary>Kumpulan B preview (71 events)</summary>
+
+![Kalendar Akademik 2027 — Kumpulan B preview](docs/preview-kumpulan-b.png)
+
+</details>
+
+Interactive preview: open [`docs/preview.html`](docs/preview.html) in a browser — toggle Kumpulan A / B and hover or tap any coloured day to see its events.
+
 ## What's inside
 
 Events are all-day entries with an `Asia/Kuala_Lumpur` calendar timezone and a Malay `CATEGORIES` value:
@@ -104,6 +117,9 @@ All dates are all-day events; no alarms or reminders are attached.
 ├── docs/
 │   ├── SOURCE.md                 # provenance and extraction decisions
 │   ├── IMPORT.md                 # macOS Calendar / Google Calendar import guide
+│   ├── preview.html              # interactive year preview (standalone)
+│   ├── preview-kumpulan-a.png    # README preview image — Kumpulan A
+│   ├── preview-kumpulan-b.png    # README preview image — Kumpulan B
 │   ├── RELEASE_PLAN.md           # v0.9 release checklist and commands
 │   └── releases/v0.9.md          # GitHub Release notes draft
 ├── tools/
